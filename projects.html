@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Projects Dashboard</title>
+  <meta name="description" content="A simple student project page showing community projects, project details, and navigation links.">
+</head>
+<body>
+
+  <a href="#maincontent">skip to main content</a>
+
+   <header>
+    <nav>
+      <div>
+      <img src="logo.png" alt="community logo">
+    </div>
+      <a href="index.html">Home</a> |
+      <a href="officials.html">Officials</a> |
+      <a href="projects.html">Projects</a> |
+      <a href="facilities.html">Facilities</a> |
+        <a href="announcements.html">Announcements</a> |
+      <a href="adminlogin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main id="maincontent">
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <form>
+        <label for="search">Search projects:</label>
+        <input type="search" id="search" name="search">
+
+        <label for="status">Status:</label>
+        <select id="status" name="status">
+          <option>ongoing</option>
+          <option>completed</option>
+        </select>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date">
+
+        <button type="button">add project</button>
+      </form>
+
+      <section aria-label="project list">
+        <article>
+          <h3>Project Title 1</h3>
+          <p>Status: Ongoing</p>
+          <p>Progress: 60%</p>
+          <img src="placeholder1.png" alt="project illustration 1">
+        </article>
+
+        <article>
+          <h3>Project Title 2</h3>
+          <p>Status: Completed</p>
+          <p>Progress: 100%</p>
+          <img src="placeholder2.png" alt="project illustration 2">
+        </article>
+
+        <article>
+          <h3>Project Title 3</h3>
+          <p>Status: Ongoing</p>
+          <p>Progress: 40%</p>
+          <img src="placeholder3.png" alt="project illustration 3">
+        </article>
+      </section>
+    </section>
+
+    <section id="project-detail">
+      <h2>Project Detail</h2>
+      <p><strong>Start Date:</strong> 01/01/2025</p>
+      <p><strong>End Date:</strong> 01/01/2026</p>
+      <p><strong>Budget:</strong> 100,000</p>
+
+      <h3>Project Photos</h3>
+      <img src="photo1.png" alt="project photo 1">
+      <img src="photo2.png" alt="project photo 2">
+      <img src="photo3.png" alt="project photo 3">
+      <button type="button">upload photo</button>
+
+      <p>Notes:</p>
+      <textarea rows="4" cols="50"></textarea>
+
+      <div>
+        <button type="button">edit</button>
+        <button type="button">update</button>
+        <button type="button">upload</button>
+      </div>
+    </section>
+  </main>
+
+ 
+<footer>
+  <nav>
+    <a href="about.html">Operating Hours</a> |
+    <a href="about.html">Address</a> |
+    <a href="about.html">Email</a> |
+    <a href="about.html">Emergency Contact</a> |
+    <a href="about.html">About</a>
+  </nav>
+</footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
